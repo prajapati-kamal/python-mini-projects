@@ -1,2 +1,2 @@
-# python-mini-projects
-Small Python utilities: password generator, MAC address generator, socket programs
+# Python Mini Projects
+Small Python utilities: password generator, MAC address generator, socket tools
